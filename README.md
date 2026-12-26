@@ -12,23 +12,9 @@ Canonical activity units · Unsupervised segmentation · Semantic-attribute pred
 
 MOSAIC identifies latent sub-activities within complex human activities from multi-IMU recordings. Short activity instances provide **canonical activity units (CAUs)** for learning semantic attributes. Within longer activity intervals, change-point detection identifies segments, and the learned model predicts their semantic representations.
 
-```mermaid
-flowchart LR
-    A[Multi-IMU recordings<br/>and activity intervals] --> B{Duration threshold T}
-    B -->|Short instances| C[Canonical activity units]
-    C --> D[Compact features<br/>and semantic targets]
-    D --> E[Semantic-attribute models]
-    B -->|Longer instances| F[Change-point detection]
-    F --> G[Segment features<br/>and dimensionality reduction]
-    G --> H[Predicted sub-activity<br/>semantic representations]
-    E --> H
-    classDef input fill:#e8f1fc,stroke:#3568a3,color:#18334f;
-    classDef train fill:#e8f6ef,stroke:#378360,color:#174732;
-    classDef infer fill:#fff3df,stroke:#b98027,color:#614216;
-    class A,B input;
-    class C,D,E train;
-    class F,G,H infer;
-```
+![MOSAIC workflow: short activity instances train semantic-attribute models, while longer instances are segmented and transformed to predict latent sub-activity representations.](docs/assets/mosaic.png)
+
+*Overview of MOSAIC's CAU-based training and sub-activity prediction phases.*
 
 ## Run MOSAIC on LARa
 
