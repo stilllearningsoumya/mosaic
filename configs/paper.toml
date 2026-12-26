@@ -1,0 +1,16 @@
+# Public inputs are supplied separately. No data or results are embedded here.
+thresholds = [2, 3, 4, 5]
+main_threshold = 5
+main_detector = "kernelcpd"
+main_penalty = 50
+main_method = "grp"
+projection_seed = 42
+forest_seed = 10
+reductions = ["none", "grp", "pca", "umap"]
+seed_runs = [0, 1, 2]
+detectors = ["kernelcpd", "pelt"]
+penalties = [25, 50, 100]
+boundary_tolerances_seconds = [0.5, 1.0, 2.0]
+bootstrap_resamples = 10000
+penalty_bootstrap_seed = 20261224
+arm_bootstrap_seed = 20261205

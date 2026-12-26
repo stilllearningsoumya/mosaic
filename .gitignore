@@ -221,3 +221,29 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# MOSAIC inputs and generated research artifacts stay outside this repository.
+.DS_Store
+/data/
+/datasets/
+/results/
+/outputs/
+/runs/
+/checkpoints/
+/models/
+*.csv
+*.json
+*.jsonl
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.parquet
+*.zip
+*.tar
+*.gz
+*.pdf
+*.mp4
