@@ -16,7 +16,7 @@ MOSAIC identifies latent sub-activities within complex human activities from mul
 
 *Overview of MOSAIC's CAU-based training and sub-activity prediction phases.*
 
-## Run MOSAIC on LARa
+## Run MOSAIC
 
 The following walkthrough uses the publicly available **LARa** sensor recordings and their supplied labels. No additional manual annotations are needed for this evaluation.
 
